@@ -2,7 +2,7 @@
 
 | **Name: Karthi M ** |  | **Reg. No.: 26012370** |  |
 |---|---|---|---|
-| **Date:1/12/2026** | | **Batch / Section:26ODJ153** | |
+| **Date:1/12/2026** | | **Batch / Section:26ODJ153** | | 
 
 ---
 
@@ -78,10 +78,12 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 ## OBSERVATION AND TABULATION
 
 ### A. KVL – Voltage measurements
+<img width="1280" height="960" alt="WhatsApp Image 2026-12-01 at 9 35 21 PM" src="https://github.com/user-attachments/assets/024d8d17-7ac0-4535-a25c-7be397b61dc4" />
 
 
 
 ### B. KCL – Current measurements
+<img width="1280" height="960" alt="WhatsApp Image 2026-12-01 at 9 35 22 PM" src="https://github.com/user-attachments/assets/ce4793cb-7937-4891-8b86-e491f18683a2" />
 
 
 ## CALCULATIONS
@@ -91,10 +93,9 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 According to KVL, **Vs = VR1 + VR2 + VR3**.
 
 Substitute the observed values and verify that the algebraic sum of the voltage drops is approximately equal to the supply voltage.
+<img width="960" height="1280" alt="WhatsApp Image 2026-12-01 at 9 35 21 PM (1)" src="https://github.com/user-attachments/assets/bdc6be18-4aef-42ad-ac12-820f24a6dde5" />
+<img width="960" height="426" alt="WhatsApp Image 2026-12-02 at 9 35 15 AM" src="https://github.com/user-attachments/assets/56b56cca-a4e1-4917-93eb-7852ac8c5d44" />
 
-*[ Paste the KVL calculation screenshot here ]*
-
-**Figure 5:** KVL calculation
 
 ### B. KCL
 
@@ -102,9 +103,9 @@ According to KCL, **It = I1 + I2 + I3**.
 
 Substitute the observed values and verify that the total current entering the node is approximately equal to the sum of the branch currents.
 
-*[ Paste the KCL calculation screenshot here ]*
+<img width="960" height="863" alt="WhatsApp Image 2026-12-02 at 9 36 49 AM" src="https://github.com/user-attachments/assets/8fa150a8-f73e-4ef9-8f82-b7cf941fb4e3" />
+<img width="960" height="1280" alt="WhatsApp Image 2026-12-01 at 9 35 23 PM" src="https://github.com/user-attachments/assets/3a4cdbb7-54e4-4de1-9090-bb8027990fb4" />
 
-**Figure 6:** KCL calculation
 
 ## RESULT
 
