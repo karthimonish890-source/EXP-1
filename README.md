@@ -93,7 +93,8 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 According to KVL, **Vs = VR1 + VR2 + VR3**.
 
 Substitute the observed values and verify that the algebraic sum of the voltage drops is approximately equal to the supply voltage.
-<img width="960" height="1280" alt="WhatsApp Image 2026-12-01 at 9 35 21 PM (1)" src="https://github.com/user-attachments/assets/bdc6be18-4aef-42ad-ac12-820f24a6dde5" />
+<img width="834" height="567" alt="WhatsApp Image 2026-12-04 at 12 26 56 PM" src="https://github.com/user-attachments/assets/d7e3e096-cf1c-4b36-b41c-04898bb27c81" />
+
 <img width="960" height="426" alt="WhatsApp Image 2026-12-02 at 9 35 15 AM" src="https://github.com/user-attachments/assets/56b56cca-a4e1-4917-93eb-7852ac8c5d44" />
 
 
@@ -104,7 +105,7 @@ According to KCL, **It = I1 + I2 + I3**.
 Substitute the observed values and verify that the total current entering the node is approximately equal to the sum of the branch currents.
 
 <img width="960" height="863" alt="WhatsApp Image 2026-12-02 at 9 36 49 AM" src="https://github.com/user-attachments/assets/8fa150a8-f73e-4ef9-8f82-b7cf941fb4e3" />
-<img width="960" height="1280" alt="WhatsApp Image 2026-12-01 at 9 35 23 PM" src="https://github.com/user-attachments/assets/3a4cdbb7-54e4-4de1-9090-bb8027990fb4" />
+<img width="801" height="586" alt="WhatsApp Image 2026-12-04 at 12 27 13 PM" src="https://github.com/user-attachments/assets/8249285a-ca6b-4264-a46e-387c17100681" />
 
 
 ## RESULT
